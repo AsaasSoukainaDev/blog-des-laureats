@@ -9,7 +9,7 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 
 <!-- _class: lead -->
 <img src="../../../../presentations/images/ofppt_logo.png" width="140" alt="Logo OFPPT">
-<img src="../../../../presentations/images/logo_solicode.png" width="140" alt="Logo SoliCode">
+<img src="../../../../presentations/images/solicode-logo.png" width="140" alt="Logo SoliCode">
 
 # Comprendre Agile and Scrum
 
@@ -22,13 +22,13 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 
 ---
 
-# Plan
+# Plan de la présentation
 
-1. Cascade et Agile
-2. Valeurs et piliers
-3. Les rôles Scrum
-4. Les événements Scrum
-5. Application au projet de films
+1. Méthodes en cascade et approche Agile
+2. Valeurs fondamentales et piliers de Scrum
+3. Rôles et responsabilités de l’équipe Scrum
+4. Événements et activités du Sprint
+5. Application concrète à la gestion d’une salle de sport
 
 ---
 
