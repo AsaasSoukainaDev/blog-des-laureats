@@ -7,9 +7,15 @@ header: "Solicode — Product Backlog & Estimation"
 footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 ---
 
-# Product Backlog & Estimation
+<!-- _class: lead -->
+<img src="../../../../presentations/images/ofppt_logo.png" width="140" alt="Logo OFPPT">
+<img src="../../../../presentations/images/solicode-logo.png" width="140" alt="Logo SoliCode">
 
-### Projet : Gestion des Disciplines (Salle de Sport)
+# Atelier Product Backlog & Estimation
+
+### Prioriser, estimer et préparer le MVP
+
+**Projet :** Gestion des disciplines d'une salle de sport
 
 - **Apprenante** : Asaas Soukayna
 - **Encadrant** : ES-Sarraj Fouad
