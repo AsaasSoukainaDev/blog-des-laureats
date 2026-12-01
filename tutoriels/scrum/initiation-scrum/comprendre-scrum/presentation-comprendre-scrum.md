@@ -101,15 +101,15 @@ Le Sprint contient les quatre autres événements.
 
 ---
 
-# Notre projet : plateforme de films
+# Notre projet : gestion d'une salle de sport
 
-**Objectif :** découvrir et consulter les films.
+**Objectif :** gérer les disciplines et les séances de la salle.
 
 Trois tables principales :
 
-- **Film** — entité principale
-- **Réalisateur** — informations du réalisateur
-- **Genre cinématographique** — classification
+- **Discipline** — entité principale (Yoga, Musculation, etc.)
+- **Science** — classification de la discipline
+- **Séance** — planification des cours avec un coach
 
 ---
 
@@ -117,13 +117,14 @@ Trois tables principales :
 
 **Objectif du Sprint**
 
-Permettre au visiteur de consulter un premier catalogue de films.
+Permettre à l'administrateur de consulter et d'ajouter des disciplines.
 
 **Travail sélectionné**
 
-- Afficher les films disponibles
-- Présenter les informations des films
-- Afficher réalisateur et genre selon les relations définies
+- Afficher la liste des disciplines existantes
+- Ajouter une nouvelle discipline via un formulaire
+- Valider les données (libellé > 4 caractères)
+- Afficher la science associée à chaque discipline
 
 ---
 
@@ -131,10 +132,10 @@ Permettre au visiteur de consulter un premier catalogue de films.
 
 | Événement | Exemple dans notre projet |
 |---|---|
-| Planning | Choisir le catalogue |
-| Daily | Suivre l'avancement |
-| Review | Présenter le catalogue |
-| Retrospective | Définir des améliorations |
+| Planning | Choisir la gestion des disciplines |
+| Daily | Suivre l'avancement du CRUD |
+| Review | Présenter l'ajout et l'affichage |
+| Retrospective | Définir des améliorations pour les séances |
 
 Sprint : une semaine dans cet exemple.
 
@@ -142,13 +143,14 @@ Sprint : une semaine dans cet exemple.
 
 # Incrément et Definition of Done
 
-**Incrément :** catalogue fonctionnel et consultable.
+**Incrément :** module de gestion des disciplines fonctionnel.
 
 **DoD — terminé lorsque :**
 
-- Le catalogue s'affiche sans erreur
-- Les données et associations sont correctes
-- L'affichage est utilisable sur mobile
+- La liste des disciplines s'affiche sans erreur
+- L'ajout d'une discipline fonctionne et s'enregistre en base
+- Les erreurs de validation sont affichées clairement
+- L'interface est utilisable sur mobile
 - Les vérifications de l'équipe sont réussies
 
 ---
@@ -160,4 +162,4 @@ Sprint : une semaine dans cet exemple.
 - Chaque Sprint produit un incrément
 - Les retours améliorent le produit
 
-**Notre premier résultat : un catalogue de films fonctionnel.**
+**Notre premier résultat : un module de gestion des disciplines fonctionnel.**
