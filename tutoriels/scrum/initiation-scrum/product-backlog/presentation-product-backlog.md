@@ -20,86 +20,111 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 
 # Plan de la présentation
 
-1. Les notions clés (Backlog, Story Points, MoSCoW)
-2. Le Product Backlog de notre projet
-3. La priorisation MoSCoW (MVP)
-4. Les contrats qualités (DoR et DoD)
+1. Le Product Backlog
+2. L'estimation en Story Points (Fibonacci)
+3. La priorisation MoSCoW
+4. Le MVP du Sprint 1
+5. Les contrats qualité (DoR et DoD)
 
 ---
 
-# 1. Les notions clés
+# 1. Le Product Backlog
 
-- **Product Backlog** : La liste ordonnée et vivante de toutes les fonctionnalités du projet.
-- **Story Points** : Unité de mesure relative de l'effort (pas en heures !). On utilise la suite de Fibonacci : 1, 2, 3, 5, 8.
-- **MoSCoW** : Méthode de priorisation (Must, Should, Could, Won't).
-- **DoR (Definition of Ready)** : Les conditions pour qu'une story puisse commencer.
-- **DoD (Definition of Done)** : Les conditions pour qu'une story soit considérée comme terminée.
-
----
-
-# 2. Notre Product Backlog (Must Have)
-
-**US-01 : Consulter la liste**
-- *En tant qu'* Administrateur, *je veux* voir les disciplines *afin de* vérifier l'offre.
-- **Critères :** Tri par ID, affichage libellé + description.
-- **Estimation :** 2 Story Points.
-
-**US-02 : Ajouter une discipline**
-- *En tant qu'* Administrateur, *je veux* ajouter une discipline *afin de* développer l'offre.
-- **Critères :** Validation libellé > 4 caractères, sauvegarde MySQL, message de succès.
-- **Estimation :** 3 Story Points.
+- Liste ordonnée et vivante des besoins du produit.
+- Gérée par le Product Owner.
+- Priorisée selon la valeur métier.
+- Évolue pendant tout le projet.
 
 ---
 
-# 2. Notre Product Backlog (Must Have - Suite)
+# 2. L'estimation en Story Points
 
-**US-03 : Associer à une science**
-- *En tant qu'* Administrateur, *je veux* choisir la science *afin de* classifier la discipline.
-- **Critères :** Menu déroulant des sciences, champ obligatoire.
-- **Estimation :** 3 Story Points.
+**Les Story Points mesurent l'effort relatif (pas en heures).**
 
-**US-04 : Modifier une discipline (Should Have)**
-- *En tant qu'* Administrateur, *je veux* modifier une discipline *afin de* corriger les erreurs.
-- **Estimation :** 3 Story Points.
+| Points | Effort relatif |
+| :--- | :--- |
+| 1 | Très simple |
+| 2 | Simple |
+| 3 | Moyen |
+| 5 | Complexe |
+| 8 | Très complexe |
 
----
-
-# 3. Priorisation MoSCoW & MVP
-
-| Priorité | Fonctionnalité | Statut |
-| :--- | :--- | :--- |
-| **Must Have** | US-01, US-02, US-03 (Lister, Ajouter, Classifier) | ✅ **MVP Sprint 1** |
-| **Should Have** | US-04, US-05 (Modifier, Supprimer) | ⏳ Sprint 2 |
-| **Could Have** | US-06 (Barre de recherche) | 💡 Optionnel |
-| **Won't Have** | Authentification, Gestion Coachs, Upload images | ❌ Exclu |
-
-**Notre MVP** se concentre sur les 3 premières User Stories pour livrer rapidement de la valeur.
+*Échelle de Fibonacci : 1 · 2 · 3 · 5 · 8*
 
 ---
 
-# 4. Grilles Qualité
+# 3. Priorisation MoSCoW
 
-**✅ Definition of Ready (DoR)**
-*Une US est prête quand :*
-- Elle respecte le format "En tant que... je veux... afin de...".
-- Ses critères d'acceptation sont testables.
-- Elle est estimée (max 8 points).
-- La table MySQL est prête.
+- **Must Have** : Indispensable (MVP).
+- **Should Have** : Important, mais peut attendre.
+- **Could Have** : Facultatif.
+- **Won't Have** : Exclu de cette version.
 
-**🏁 Definition of Done (DoD)**
-*Une US est terminée quand :*
-- Le code respecte l'architecture MVC (Controller → Service → DAO).
-- Les exceptions sont gérées (ex: libellé < 4 caractères).
-- Les tests API (GET/POST) fonctionnent.
-- L'interface est responsive.
+*Le MVP est la première version utile et minimale.*
+
+---
+
+# 4. Notre Product Backlog (Tableau)
+
+| ID | User Story | SP | Priorité |
+| :--- | :--- | :--- | :--- |
+| US-01 | Consulter la liste | 2 | Must |
+| US-02 | Ajouter une discipline | 3 | Must |
+| US-03 | Associer à une science | 3 | Must |
+| US-04 | Modifier une discipline | 3 | Should |
+| US-05 | Supprimer une discipline | 2 | Should |
+| US-06 | Barre de recherche | 2 | Could |
+
+---
+
+# 5. Le MVP du Sprint 1
+
+**Fonctionnalités incluses :**
+- US-01 : Consulter la liste — 2 SP
+- US-02 : Ajouter une discipline — 3 SP
+- US-03 : Associer à une science — 3 SP
+
+**Total : 8 Story Points.**
+
+*Objectif : livrer une première version fonctionnelle du catalogue.*
+
+---
+
+# 6. Definition of Ready (DoR)
+
+**Avant de commencer une US :**
+- Format "En tant que... je veux... afin de..." respecté.
+- Critères d'acceptation testables.
+- Estimation validée par l'équipe (max 8 SP).
+- Dépendances techniques (MySQL) prêtes.
+
+---
+
+# 7. Definition of Done (DoD)
+
+**Pour terminer une US :**
+- Code respectant l'architecture MVC (Controller → Service → DAO).
+- Exceptions métier gérées (ex: libellé < 4 caractères).
+- Tests API (GET/POST) fonctionnels.
+- Interface responsive.
+
+---
+
+# 8. DoR ≠ DoD
+
+| DoR | DoD |
+| :--- | :--- |
+| Avant le Sprint | Pendant et à la fin du travail |
+| La story est prête | La story est terminée |
+| Peut-on commencer ? | Est-ce vraiment fini ? |
 
 ---
 
 # Conclusion
 
-- Le **Product Backlog** nous donne une vision claire de la route à suivre.
-- L'estimation en **Story Points** permet de mesurer l'effort sans se bloquer sur des heures.
-- La méthode **MoSCoW** nous a permis d'isoler le MVP (US-01, US-02, US-03) pour le Sprint 1.
-- Les grilles **DoR et DoD** garantissent la qualité de notre code.
+- Le **Product Backlog** organise le travail par valeur.
+- Les **Story Points** mesurent l'effort sans se bloquer sur les heures.
+- **MoSCoW** isole le MVP (8 SP) pour le Sprint 1.
+- **DoR et DoD** garantissent la qualité.
 
 **Prêt à démarrer le Sprint 1 !**
