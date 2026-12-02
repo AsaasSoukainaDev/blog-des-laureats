@@ -1,0 +1,93 @@
+---
+marp: true
+theme: default
+size: 16:9
+paginate: true
+header: "Solicode — Design Thinking"
+footer: "Asaas Soukayna | Solicode Tanger"
+---
+
+<!-- _class: lead -->
+<img src="../../../../presentations/images/ofppt_logo.png" width="140" alt="Logo OFPPT">
+<img src="../../../../presentations/images/solicode-logo.png" width="140" alt="Logo SoliCode">
+
+# Design Thinking & Double Diamant
+
+### Projet : Blog des Lauréats
+
+- **Apprenante** : Asaas Soukayna
+- **Encadrant** : ES-Sarraj Fouad
+- **Établissement** : Solicode Tanger
+
+---
+
+# Sommaire
+
+1. Qu'est-ce que le Design Thinking ?
+2. Les 5 phases du Design Thinking
+3. Le modèle du Double Diamant
+4. Application au Blog des Lauréats
+5. Conclusion
+
+---
+
+# 1. Qu'est-ce que le Design Thinking ?
+
+**Définition :**
+Une démarche de conception **centrée sur l'humain**. On ne part pas de la technique, mais des **besoins réels** des utilisateurs.
+
+**Objectif :**
+Transformer des observations de terrain en solutions ergonomiques et adaptées.
+
+*Approche itérative : on peut revenir en arrière à tout moment.*
+
+---
+
+# 2. Les 5 phases du Design Thinking
+
+| Phase | Rôle |
+| :--- | :--- |
+| **1. Empathie** | Comprendre les utilisateurs (interviews, observations). |
+| **2. Définition** | Formuler clairement le problème. |
+| **3. Idéation** | Générer un maximum d'idées de solutions. |
+| **4. Prototypage** | Créer une maquette rapide (papier, Figma). |
+| **5. Test** | Montrer la maquette et recueillir les retours. |
+
+*Chaque phase est essentielle : on ne saute rien.*
+
+---
+
+# 3. Le Modèle du Double Diamant
+
+**Alternance entre divergence et convergence :**
+
+| Diamant | Phase | Action |
+| :--- | :--- | :--- |
+| **1er** | Divergence | Explorer les besoins (Empathie). |
+| **1er** | Convergence | Cibler le problème (Définition). |
+| **2ème** | Divergence | Générer des idées (Idéation). |
+| **2ème** | Convergence | Choisir et tester la solution (Prototypage/Test). |
+
+*On explore large avant de décider.*
+
+---
+
+# 4. Application au Blog des Lauréats
+
+**1. Empathie** : Nous avons interrogé des apprenants et des lauréats.
+**2. Définition** : *"Les apprenants ne trouvent pas de retours d'expérience structurés."*
+**3. Idéation** : Blog, forum, newsletter, podcast.
+**4. Prototypage** : Maquette papier des écrans principaux.
+**5. Test** : Retours des utilisateurs sur la maquette.
+
+*Résultat : un blog éditorial validé par les utilisateurs.*
+
+---
+
+# Conclusion
+
+- Le **Design Thinking** nous force à penser **utilisateur** avant de penser **code**.
+- Le **Double Diamant** nous apprend à **explorer** avant de **décider**.
+- Pour le **Blog des Lauréats**, cette démarche a permis de valider le concept avant de développer.
+
+**Prochaine étape : Le prototypage et le développement !**
