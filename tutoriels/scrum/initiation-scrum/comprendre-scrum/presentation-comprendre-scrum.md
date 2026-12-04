@@ -9,26 +9,26 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 
 <!-- _class: lead -->
 <img src="../../../../presentations/images/ofppt_logo.png" width="140" alt="Logo OFPPT">
-<img src="../../../../presentations/images/solicode-logo.png" width="140" alt="Logo SoliCode">
+<img src="../../../../presentations/images/logo_solicode.png" width="140" alt="Logo SoliCode">
 
 # Comprendre Agile and Scrum
 
 ### Application à une plateforme de streaming — Films
 
-- **Apprenante** : Asaas soukayna
+- **Apprenante** : Mesbahi Nour
 - **Encadrante** : ES-Sarraj Fouad
 - **Établissement** : Solicode Tanger
 - **Date** : 1 décembre 2026
 
 ---
 
-# Plan de la présentation
+# Plan
 
-1. Méthodes en cascade et approche Agile
-2. Valeurs fondamentales et piliers de Scrum
-3. Rôles et responsabilités de l’équipe Scrum
-4. Événements et activités du Sprint
-5. Application concrète à la gestion d’une salle de sport
+1. Cascade et Agile
+2. Valeurs et piliers
+3. Les rôles Scrum
+4. Les événements Scrum
+5. Application au projet de films
 
 ---
 
@@ -101,15 +101,15 @@ Le Sprint contient les quatre autres événements.
 
 ---
 
-# Notre projet : gestion d'une salle de sport
+# Notre projet : plateforme de films
 
-**Objectif :** gérer les disciplines et les séances de la salle.
+**Objectif :** découvrir et consulter les films.
 
 Trois tables principales :
 
-- **Discipline** — entité principale (Yoga, Musculation, etc.)
-- **Science** — classification de la discipline
-- **Séance** — planification des cours avec un coach
+- **Film** — entité principale
+- **Réalisateur** — informations du réalisateur
+- **Genre cinématographique** — classification
 
 ---
 
@@ -117,14 +117,13 @@ Trois tables principales :
 
 **Objectif du Sprint**
 
-Permettre à l'administrateur de consulter et d'ajouter des disciplines.
+Permettre au visiteur de consulter un premier catalogue de films.
 
 **Travail sélectionné**
 
-- Afficher la liste des disciplines existantes
-- Ajouter une nouvelle discipline via un formulaire
-- Valider les données (libellé > 4 caractères)
-- Afficher la science associée à chaque discipline
+- Afficher les films disponibles
+- Présenter les informations des films
+- Afficher réalisateur et genre selon les relations définies
 
 ---
 
@@ -132,10 +131,10 @@ Permettre à l'administrateur de consulter et d'ajouter des disciplines.
 
 | Événement | Exemple dans notre projet |
 |---|---|
-| Planning | Choisir la gestion des disciplines |
-| Daily | Suivre l'avancement du CRUD |
-| Review | Présenter l'ajout et l'affichage |
-| Retrospective | Définir des améliorations pour les séances |
+| Planning | Choisir le catalogue |
+| Daily | Suivre l'avancement |
+| Review | Présenter le catalogue |
+| Retrospective | Définir des améliorations |
 
 Sprint : une semaine dans cet exemple.
 
@@ -143,14 +142,13 @@ Sprint : une semaine dans cet exemple.
 
 # Incrément et Definition of Done
 
-**Incrément :** module de gestion des disciplines fonctionnel.
+**Incrément :** catalogue fonctionnel et consultable.
 
 **DoD — terminé lorsque :**
 
-- La liste des disciplines s'affiche sans erreur
-- L'ajout d'une discipline fonctionne et s'enregistre en base
-- Les erreurs de validation sont affichées clairement
-- L'interface est utilisable sur mobile
+- Le catalogue s'affiche sans erreur
+- Les données et associations sont correctes
+- L'affichage est utilisable sur mobile
 - Les vérifications de l'équipe sont réussies
 
 ---
@@ -162,4 +160,4 @@ Sprint : une semaine dans cet exemple.
 - Chaque Sprint produit un incrément
 - Les retours améliorent le produit
 
-**Notre premier résultat : un module de gestion des disciplines fonctionnel.**
+**Notre premier résultat : un catalogue de films fonctionnel.**

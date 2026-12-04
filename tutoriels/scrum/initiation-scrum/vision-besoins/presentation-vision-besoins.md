@@ -7,15 +7,9 @@ header: "Solicode — Vision Produit & Besoins"
 footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 ---
 
-<!-- _class: lead -->
-<img src="../../../../presentations/images/ofppt_logo.png" width="140" alt="Logo OFPPT">
-<img src="../../../../presentations/images/solicode-logo.png" width="140" alt="Logo SoliCode">
+# Définir la Vision Produit et les Besoins
 
-# Atelier Vision Produit & Besoins
-
-### Comprendre les utilisateurs avant de développer
-
-**Projet :** Gestion des disciplines d'une salle de sport
+### Projet : Gestion des Disciplines (Salle de Sport)
 
 - **Apprenante** : Asaas Soukayna
 - **Encadrant** : ES-Sarraj Fouad
@@ -26,35 +20,33 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 
 # Plan de la présentation
 
-1. Présentation du projet
-2. La Vision Produit
-3. Les Personas cibles
+1. Les notions clés (Vision, Personas, User Stories)
+2. La Vision de notre projet
+3. Les Personas
 4. Les User Stories et critères d'acceptation
-5. Le périmètre du MVP et les évolutions
+5. Le périmètre du MVP
 
 ---
 
-# 1. Présentation du projet
+# 1. Les notions clés
 
-**Nom du projet :** Gestion des Disciplines (Salle de Sport)
-**Type :** Application web (MVC / MySQL)
-
-**Objectif :** Permettre aux administrateurs de gérer le catalogue des disciplines sportives.
-
-**Entités principales :**
-- **Discipline** : l'activité sportive (Yoga, Musculation...).
-- **Science** : la classification de la discipline.
-- *(À venir : Séance, Coach)*
+- **Vision Produit** : La boussole du projet (Pourquoi on le fait ?).
+- **Personas** : Portraits fictifs des utilisateurs cibles pour guider les choix.
+- **User Story** : Fonctionnalité vue par l'utilisateur. Format : *"En tant que... je veux... afin de..."*.
+- **Critères d'acceptation** : Conditions mesurables pour valider la fin d'une story.
+- **MVP** : Version minimale mais fonctionnelle du produit.
 
 ---
 
 # 2. Notre Vision Produit
 
-**Découvrir et organiser facilement les activités sportives grâce à un catalogue simple, fiable et accessible.**
-
-**Valeur apportée :**
-- **Administrateur :** organiser et mettre à jour le catalogue.
-- **Coach :** consulter les disciplines disponibles.
+**Pour** les administrateurs de salle de sport, 
+**Qui** ont besoin de gérer l'organisation des activités, 
+**Le** système de gestion de salle de sport 
+**Est un** outil web de gestion des disciplines, 
+**Qui** permet de centraliser et d'organiser les cours simplement. 
+**Contrairement à** Excel, 
+**Notre produit** offre une base de données fiable accessible instantanément.
 
 ---
 
@@ -63,79 +55,44 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 | Persona | Karim (Administrateur) | Sarah (Coach) |
 | :--- | :--- | :--- |
 | **Rôle** | Gérant de la salle | Coach sportive |
-| **Objectif** | Ajouter et organiser les disciplines | Consulter les disciplines |
+| **Objectif** | Ajouter et organiser les disciplines | Consulter les disciplines pour préparer ses séances |
 | **Contrainte** | Manque de temps, veut une interface simple | Utilise son téléphone, besoin de responsive |
 
 ---
 
-# 4. User Story : définition
+# 4. Les User Stories (1/2)
 
-Une fonctionnalité exprimée du point de vue utilisateur.
-
-**Structure :**
-> *En tant que [utilisateur], je veux [action], afin de [bénéfice].*
-
-**Exemple :**
-> En tant qu'**Administrateur**, je veux **ajouter une discipline** afin de **développer l'offre**.
-
-Un critère d'acceptation doit être concret et testable.
-
----
-
-# 4. User Stories — Administrateur (1/2)
-
-**US01 — Consulter la liste**
+**US 1 : Consulter la liste**
 - *En tant qu'* **Administrateur**, *je veux* **voir toutes les disciplines** *afin de* **vérifier l'offre**.
-- **Critères :** Tri par ID, affichage libellé + description.
+- **Critères :** Tri par ID, affichage libellé + description, message si vide.
 
-**US02 — Ajouter une discipline**
+**US 2 : Ajouter une discipline**
 - *En tant qu'* **Administrateur**, *je veux* **ajouter une discipline** *afin de* **développer l'offre**.
 - **Critères :** Validation libellé > 4 caractères, message de succès, sauvegarde MySQL.
 
 ---
 
-# 4. User Stories — Administrateur (2/2)
+# 4. Les User Stories (2/2)
 
-**US03 — Associer à une science**
+**US 3 : Associer à une science**
 - *En tant qu'* **Administrateur**, *je veux* **choisir la science** *afin de* **classifier la discipline**.
 - **Critères :** Menu déroulant des sciences, champ obligatoire, enregistrement de `id_science`.
 
 ---
 
-# 5. Critères d'acceptation (Exemple)
+# 5. Périmètre du MVP
 
-**User Story : Ajouter une discipline**
-
-Pour être validée, cette fonctionnalité doit respecter :
-1. Le libellé doit contenir au moins 4 caractères.
-2. La discipline doit être sauvegardée dans MySQL.
-3. Un message de succès doit s'afficher à l'utilisateur.
-
-*Un critère doit être concret et testable.*
-
----
-
-# 6. MVP — Première version
-
-**✅ Inclus dans le Sprint 1 (MVP) :**
+**✅ Dans le Sprint 1 (MVP) :**
 - Affichage de la liste (GET)
 - Ajout avec validation (POST)
 - API JSON fonctionnelle
 - Interface responsive (Tailwind)
 
-**Objectif :** fournir une première version utile et testable.
-
----
-
-# 7. Évolutions futures
-
-**⏳ Reporté aux versions suivantes :**
+**⏳ Reporté (Backlog) :**
 - Modification / Suppression (PUT/DELETE)
 - Gestion des Coachs et Séances
-- Authentification (Login/Mot de passe)
-- Upload d'images pour illustrer les disciplines
-
-*Ces fonctions ne sont pas nécessaires pour valider le MVP.*
+- Authentification
+- Upload d'images
 
 ---
 
