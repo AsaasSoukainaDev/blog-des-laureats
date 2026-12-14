@@ -1,4 +1,4 @@
-# Découvrir le Product Backlog : Epics, Story Points et MoSCoW
+# Comprendre le Product Backlog : Epics, Story Points et MoSCoW
 
 **Projet :** Gestion des disciplines d'une salle de sport  
 **Apprenante :** Asaas Soukayna  
@@ -6,20 +6,22 @@
 **Établissement :** Solicode Tanger  
 **Date :** 1 décembre 2026
 
-## 1. Les notions fondamentales
+## 1. Concepts essentiels
 
-- **Epic :** grand thème qui regroupe plusieurs User Stories liées à un même objectif.
-- **Product Backlog :** liste ordonnée et évolutive des besoins du produit, classés selon leur valeur métier.
-- **Story Points :** estimation de l'effort relatif d'une User Story. Ils ne représentent pas des heures ou des jours. L'échelle utilisée est : **1, 2, 3, 5, 8**.
-- **MoSCoW :** méthode de priorisation qui distingue les fonctionnalités indispensables (**Must**), importantes (**Should**), facultatives (**Could**) et non prévues dans la version actuelle (**Won't**).
+- **Epic :** thème de grande ampleur qui rassemble plusieurs User Stories autour d'un objectif commun.
+- **Product Backlog :** liste évolutive et ordonnée des besoins du produit, priorisés selon leur valeur métier.
+- **Story Points :** mesure relative de l'effort nécessaire pour réaliser une User Story. Ils ne correspondent pas à une durée en heures ou en jours. L'échelle retenue est **1, 2, 3, 5 et 8**.
+- **MoSCoW :** méthode permettant de classer les fonctionnalités selon leur priorité :
+	- **Must Have :** indispensable pour la version visée.
+	- **Should Have :** important, mais pouvant être réalisé plus tard.
+	- **Could Have :** souhaitable si le temps et les ressources le permettent.
+	- **Won't Have :** exclu de la version actuelle.
 
-## 2. Epic du projet
+## 2. Epic : gestion du catalogue des disciplines
 
-**Epic 1 : Gestion du catalogue des disciplines**
+**Objectif :** donner à l'administrateur les moyens de consulter et de gérer les disciplines proposées par la salle de sport.
 
-**Objectif :** permettre à l'administrateur de consulter et de gérer les disciplines proposées par la salle de sport.
-
-Cet Epic regroupe les quatre User Stories suivantes :
+L'Epic est décliné en quatre User Stories :
 
 | ID | User Story | Critères d'acceptation essentiels | Story Points | MoSCoW |
 |---|---|---|---:|---|
@@ -28,9 +30,9 @@ Cet Epic regroupe les quatre User Stories suivantes :
 | US-03 | En tant qu'administrateur, je veux associer une discipline à une science afin de la classer correctement. | Afficher les sciences existantes, rendre `id_science` obligatoire et enregistrer l'association. | 3 | Must Have |
 | US-04 | En tant qu'administrateur, je veux modifier une discipline afin de mettre à jour ses informations. | Afficher les données existantes, valider le libellé et enregistrer les modifications. | 3 | Should Have |
 
-## 3. Estimation et priorisation
+## 3. Ordre de priorité et estimation
 
-Les User Stories sont ordonnées selon leur priorité métier. Les estimations sont relatives et servent à comparer les efforts.
+Les User Stories sont classées selon leur valeur métier. Les Story Points permettent de comparer l'effort relatif associé à chacune.
 
 | Ordre | User Story | Estimation | Priorité |
 |---:|---|---:|---|
@@ -40,13 +42,13 @@ Les User Stories sont ordonnées selon leur priorité métier. Les estimations s
 | 4 | US-04 : Modifier une discipline | 3 SP | Should Have |
 | | **Total** | **11 SP** | |
 
-Pour les évolutions futures :
-- **Could Have :** ajouter une barre de recherche.
-- **Won't Have dans cette version :** intégrer l'authentification ou la gestion des séances et des coachs.
+**Évolutions envisagées :**
+- **Could Have :** proposer une barre de recherche.
+- **Won't Have dans cette version :** ajouter l'authentification ou la gestion des séances et des coachs.
 
 ## 4. MVP du Sprint 1
 
-Le MVP contient les trois User Stories indispensables (**Must Have**) :
+Le MVP du premier Sprint comprend les trois User Stories considérées comme indispensables (**Must Have**) :
 
 - US-01 : Consulter les disciplines — 2 SP.
 - US-02 : Ajouter une discipline — 3 SP.
@@ -54,8 +56,8 @@ Le MVP contient les trois User Stories indispensables (**Must Have**) :
 
 **Total : 8 Story Points.**
 
-**Objectif :** livrer une première version permettant à l'administrateur de consulter le catalogue, d'ajouter des disciplines et de les classer.
+**Objectif du MVP :** fournir une première version dans laquelle l'administrateur peut consulter le catalogue, ajouter des disciplines et les associer à une science.
 
 ## Conclusion
 
-L'Epic regroupe les User Stories liées à la gestion du catalogue. Le Product Backlog les organise par valeur métier, les Story Points estiment leur effort et MoSCoW définit les priorités. Les trois fonctionnalités Must Have constituent le MVP proposé pour le Sprint 1, estimé à 8 Story Points.
+L'Epic rassemble les besoins liés au catalogue des disciplines. Le Product Backlog les ordonne par valeur métier, les Story Points évaluent leur effort relatif et MoSCoW précise leur priorité. Les trois User Stories **Must Have** forment le MVP proposé pour le Sprint 1, estimé à **8 Story Points**.
