@@ -13,9 +13,9 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 
 # Comprendre Agile and Scrum
 
-### Application à une plateforme de streaming — Films
+### Application à une plateforme de gestion — Salle de Sport
 
-- **Apprenante** : Mesbahi Nour
+- **Apprenante** : Asaas Soukayna
 - **Encadrante** : ES-Sarraj Fouad
 - **Établissement** : Solicode Tanger
 - **Date** : 1 décembre 2026
@@ -28,7 +28,7 @@ footer: "Encadrant : ES-Sarraj Fouad | Solicode Tanger"
 2. Valeurs et piliers
 3. Les rôles Scrum
 4. Les événements Scrum
-5. Application au projet de films
+5. Application au projet de salle de sport
 
 ---
 
@@ -101,15 +101,14 @@ Le Sprint contient les quatre autres événements.
 
 ---
 
-# Notre projet : plateforme de films
+# Notre projet : gestion de salle de sport
 
-**Objectif :** découvrir et consulter les films.
+**Objectif :** gérer les disciplines et les sciences.
 
-Trois tables principales :
+Deux tables principales :
 
-- **Film** — entité principale
-- **Réalisateur** — informations du réalisateur
-- **Genre cinématographique** — classification
+- **Discipline** — entité principale (Yoga, Musculation...)
+- **Science** — classification de la discipline
 
 ---
 
@@ -117,13 +116,13 @@ Trois tables principales :
 
 **Objectif du Sprint**
 
-Permettre au visiteur de consulter un premier catalogue de films.
+Permettre à l'administrateur de consulter et d'ajouter des disciplines avec validation.
 
 **Travail sélectionné**
 
-- Afficher les films disponibles
-- Présenter les informations des films
-- Afficher réalisateur et genre selon les relations définies
+- Afficher la liste des disciplines
+- Ajouter une discipline avec validation (libellé > 4 caractères)
+- Afficher la science associée à chaque discipline (jointure SQL)
 
 ---
 
@@ -131,10 +130,10 @@ Permettre au visiteur de consulter un premier catalogue de films.
 
 | Événement | Exemple dans notre projet |
 |---|---|
-| Planning | Choisir le catalogue |
-| Daily | Suivre l'avancement |
-| Review | Présenter le catalogue |
-| Retrospective | Définir des améliorations |
+| Planning | Choisir la gestion des disciplines |
+| Daily | Suivre l'avancement (blocage MySQL) |
+| Review | Présenter la liste et l'ajout |
+| Retrospective | Définir des améliorations (mode sombre, filtres) |
 
 Sprint : une semaine dans cet exemple.
 
@@ -142,14 +141,14 @@ Sprint : une semaine dans cet exemple.
 
 # Incrément et Definition of Done
 
-**Incrément :** catalogue fonctionnel et consultable.
+**Incrément :** liste des disciplines fonctionnelle avec ajout validé.
 
 **DoD — terminé lorsque :**
 
-- Le catalogue s'affiche sans erreur
-- Les données et associations sont correctes
-- L'affichage est utilisable sur mobile
-- Les vérifications de l'équipe sont réussies
+- La liste des disciplines s'affiche sans erreur
+- L'association Discipline-Science est affichée correctement (jointure SQL)
+- L'interface est responsive (mobile 375px)
+- Les tests API GET/POST sont réussis
 
 ---
 
@@ -160,4 +159,4 @@ Sprint : une semaine dans cet exemple.
 - Chaque Sprint produit un incrément
 - Les retours améliorent le produit
 
-**Notre premier résultat : un catalogue de films fonctionnel.**
+**Notre premier résultat : un module de gestion des disciplines fonctionnel.**
